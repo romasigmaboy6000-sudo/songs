@@ -1,0 +1,11 @@
+{
+  "name": "My Soviet Music",
+  "songs": [
+    {
+      "name": "Soviet Level Song",
+      "artist": "Unknown",
+      "id": 651204,
+      "url": "https://example.com/song.mp3"
+    }
+  ]
+}
